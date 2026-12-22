@@ -1,8 +1,10 @@
 name: Sincronizar precios
 
 on:
-  schedule:
-    - cron: "17 */2 * * *"   # cada 2 h (minuto 17 para evitar la hora en punto, que GitHub atrasa más)
+  # Pausado (22/12/2026): datos.energia.gob.ar no responde a conexiones desde fuera de Argentina, y los
+  # runners de GitHub están en EE. UU. Ver TLL-030.
+  # schedule:
+  #   - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
