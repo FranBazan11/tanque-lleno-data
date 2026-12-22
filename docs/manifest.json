@@ -1,0 +1,9 @@
+{
+  "result": {
+    "url": "https://franbazan11.github.io/tanque-lleno-data/precios.csv?v=2026-12-16T14:11:56.763064",
+    "last_modified": "2026-12-16T14:11:56.763064",
+    "source_url": "https://datos.energia.gob.ar/dataset/ae44cdea-0226-4a9d-8821-b32e719de6af/resource/3805dd67-4b26-456f-8d9f-261ccd37bb4a/download/precios_en_surtidor_resolucion_3142016_237.csv",
+    "stations": 4603,
+    "prices": 18287
+  }
+}
